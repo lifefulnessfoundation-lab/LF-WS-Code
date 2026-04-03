@@ -91,9 +91,9 @@ Join us in creating meaningful connections between youth volunteers and senior c
                 //<DonationButton variant="outline" className="border-2 border-white text-white hover:bg-white hover:text-[#8B4513] text-lg px-8 py-7" />
               </div>
               <div className="mt-8 flex items-center gap-6">
-                <a href="tel:+919876543210" className="flex items-center gap-2 text-lg hover:underline">
+                <a href="tel:+91 79942 65009" className="flex items-center gap-2 text-lg hover:underline">
                   <Phone className="w-6 h-6" />
-                  <span>+91 98765 43210</span>
+                  <span>+91 79942 65009</span>
                 </a>
                 <a href="https://wa.me/919876543210" className="flex items-center gap-2 text-lg hover:underline">
                   <MessageCircle className="w-6 h-6" />
@@ -200,7 +200,7 @@ Join us in creating meaningful connections between youth volunteers and senior c
         </div>
       </section>
 
-      {/* Testimonials */}
+      {/* Testimonials 
       <section className="py-16 lg:py-24 bg-gradient-to-br from-[#2E8B57] to-[#3CB371] text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
@@ -230,7 +230,7 @@ Join us in creating meaningful connections between youth volunteers and senior c
               </motion.div>)}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Call to Action */}
       <section className="py-16 lg:py-24 bg-[#8B4513] text-white">

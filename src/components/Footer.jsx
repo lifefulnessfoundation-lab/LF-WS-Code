@@ -50,7 +50,7 @@ const Footer = () => {
               <div className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-[#D2691E] mt-1 flex-shrink-0" />
                 <div>
-                  <p className="text-gray-300 text-base">+91 799 426 5009</p>
+                  <p className="text-gray-300 text-base">+91 79942 65009</p>
                   <p className="text-gray-400 text-sm">Mon-Sat, 9 AM - 6 PM</p>
                 </div>
               </div>
